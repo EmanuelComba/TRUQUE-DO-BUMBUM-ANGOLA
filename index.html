@@ -121,52 +121,6 @@ S
 
 })();
 </script>
-
-<script>
-// Bloquear clique direito
-document.addEventListener('contextmenu', function(e) {
-    e.preventDefault();
-});
-
-// Bloquear teclas de inspeção
-document.addEventListener('keydown', function(e) {
-
-    // F12
-    if (e.key === "F12") {
-        e.preventDefault();
-    }
-
-    // Ctrl+Shift+I
-    if (e.ctrlKey && e.shiftKey && e.key === "I") {
-        e.preventDefault();
-    }
-
-    // Ctrl+Shift+J
-    if (e.ctrlKey && e.shiftKey && e.key === "J") {
-        e.preventDefault();
-    }
-
-    // Ctrl+U
-    if (e.ctrlKey && e.key === "u") {
-        e.preventDefault();
-    }
-
-    // Ctrl+S
-    if (e.ctrlKey && e.key === "s") {
-        e.preventDefault();
-    }
-});
-
-// Detectar DevTools aberto
-setInterval(function() {
-    if (window.outerWidth - window.innerWidth > 160 || 
-        window.outerHeight - window.innerHeight > 160) {
-
-        document.body.innerHTML = "";
-        window.location.href = "about:blank";
-    }
-}, 1000);
-</script>
   
 <meta charset="utf-8"><link href="images/logo_v3.png" rel="icon" type="image/svg+xml"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://guia-coxa-e-bumbum-sem-agachamento-c6d3b087.base44.app/manifest.json" rel="manifest"><title>
    Guia Coxa e Bumbum Sem Agachamento
