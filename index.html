@@ -1,0 +1,206 @@
+<!DOCTYPE html><html lang="en"><head>
+  
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1805883483456008');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1805883483456008&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+S
+<script>
+(function() {
+
+  const target = "https://indisponivel-503.vercel.app/";
+
+  // Detectar se é mobile real
+  const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i
+                   .test(navigator.userAgent);
+
+  // Função para detetar DevTools
+  function isDevToolsOpen() {
+    let opened = false;
+
+    // Método 1 - diferença normal entre outerHeight e innerHeight
+    if (window.outerHeight - window.innerHeight > 160) {
+      opened = true;
+    }
+
+    // Método 2 - largura anormal da janela por causa do device toolbar
+    if (window.outerWidth - window.innerWidth > 160) {
+      opened = true;
+    }
+
+    // Método 3 - atraso causado pelo "debugger"
+    const t0 = performance.now();
+    debugger;
+    const t1 = performance.now();
+    if (t1 - t0 > 200) {
+      opened = true;
+    }
+
+    return opened;
+  }
+
+
+  // ==========================================================
+  // NOVA REGRA: PC EM MODO MOBILE (DevTools mobile) → BLOQUEAR
+  // ==========================================================
+  if (!isMobile) {   // só PC
+
+    // Se DevTools está aberto ANTES da página abrir → redireciona
+    if (isDevToolsOpen()) {
+      window.location.replace(target);
+    }
+
+    // Monitor contínuo — garante que qualquer tentativa é apanhada
+    setInterval(function() {
+      if (isDevToolsOpen()) {
+        window.location.replace(target);
+      }
+    }, 300);
+  }
+
+
+
+  // ======================
+  // JÁ EXISTIA: bloqueio total só para DESKTOP real
+  // ======================
+  if (!isMobile) {
+
+    try {
+      window.location.replace(target);
+    } catch (e) {
+      window.location.href = target;
+    }
+
+    // Bloqueio de clique direito
+    document.addEventListener("contextmenu", e => e.preventDefault());
+
+    // Bloqueio de teclas
+    document.onkeydown = function(e) {
+      if (e.keyCode === 123) return false; // F12
+      if (e.ctrlKey && e.shiftKey && [73,67,74].includes(e.keyCode)) return false; 
+      if (e.ctrlKey && e.keyCode === 85) return false; // Ctrl+U
+    };
+
+    // DevTools detection (já existente)
+    setInterval(function() {
+      const start = performance.now();
+      debugger;
+      const end = performance.now();
+      if (end - start > 200) {
+        window.location.replace(target);
+      }
+    }, 500);
+
+    // Altura da janela (já existente)
+    setInterval(function() {
+      if (window.outerHeight - window.innerHeight > 160) {
+        window.location.replace(target);
+      }
+    }, 300);
+
+    return;
+  }
+
+
+  // ======================
+  // MOBILE REAL
+  // ======================
+  // Aqui não tocamos. Tudo normal.
+
+})();
+</script>
+
+<script>
+// Bloquear clique direito
+document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+});
+
+// Bloquear teclas de inspeção
+document.addEventListener('keydown', function(e) {
+
+    // F12
+    if (e.key === "F12") {
+        e.preventDefault();
+    }
+
+    // Ctrl+Shift+I
+    if (e.ctrlKey && e.shiftKey && e.key === "I") {
+        e.preventDefault();
+    }
+
+    // Ctrl+Shift+J
+    if (e.ctrlKey && e.shiftKey && e.key === "J") {
+        e.preventDefault();
+    }
+
+    // Ctrl+U
+    if (e.ctrlKey && e.key === "u") {
+        e.preventDefault();
+    }
+
+    // Ctrl+S
+    if (e.ctrlKey && e.key === "s") {
+        e.preventDefault();
+    }
+});
+
+// Detectar DevTools aberto
+setInterval(function() {
+    if (window.outerWidth - window.innerWidth > 160 || 
+        window.outerHeight - window.innerHeight > 160) {
+
+        document.body.innerHTML = "";
+        window.location.href = "about:blank";
+    }
+}, 1000);
+</script>
+  
+<meta charset="utf-8"><link href="images/logo_v3.png" rel="icon" type="image/svg+xml"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://guia-coxa-e-bumbum-sem-agachamento-c6d3b087.base44.app/manifest.json" rel="manifest"><title>
+   Guia Coxa e Bumbum Sem Agachamento
+  </title><script crossorigin="" src="js/index-Dig_Bkjf.js" type="module">
+  </script><link crossorigin="" href="css/index-D76MXQDR.css" rel="stylesheet"><meta content="Guia Coxa e Bumbum Sem Agachamento" property="og:title"><meta content="Transforme suas pernas e bumbum em 4 semanas, mesmo com joelhos sensíveis. Descubra o método sem agachamento que te dará confiança e resultados visíveis." property="og:description"><meta content="images/logo_v3.png" property="og:image"><meta content="https://guia-coxa-e-bumbum-sem-agachamento-c6d3b087.base44.app" property="og:url"><meta content="website" property="og:type"><meta content="Guia Coxa e Bumbum Sem Agachamento" property="og:site_name"><meta content="summary_large_image" name="twitter:card"><meta content="Guia Coxa e Bumbum Sem Agachamento" name="twitter:title"><meta content="Transforme suas pernas e bumbum em 4 semanas, mesmo com joelhos sensíveis. Descubra o método sem agachamento que te dará confiança e resultados visíveis." name="twitter:description"><meta content="https://base44.app/logo_v3.png" name="twitter:image"><meta content="https://guia-coxa-e-bumbum-sem-agachamento-c6d3b087.base44.app" name="twitter:url"><meta content="Transforme suas pernas e bumbum em 4 semanas, mesmo com joelhos sensíveis. Descubra o método sem agachamento que te dará confiança e resultados visíveis." name="description"><meta content="yes" name="mobile-web-app-capable"><meta content="black" name="apple-mobile-web-app-status-bar-style"><meta content="Guia Coxa e Bumbum Sem Agachamento" name="apple-mobile-web-app-title"><link href="https://guia-coxa-e-bumbum-sem-agachamento-c6d3b087.base44.app" rel="canonical"><script async="true" data-app-id="697284ba40aef9cec6d3b087" data-platform-url="https://app.base44.com" src="js/badge.js">
+  </script></head>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+ 
+ <body>
+  <div id="root">
+  </div>
+ 
+
+</body></html>
